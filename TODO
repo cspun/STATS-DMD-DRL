@@ -1,0 +1,33 @@
+[x] Disable historical module
+[] Check if disabling is correct
+[] Test after training for some epochs
+[x] Metric collation (For train and test)
+[] Increase max-steps in each episode
+[] Fix number of agents each round (DO NOT SAMPLE FROM POPULATION)
+[] New population each round -- Do we maintain the current set-up where we assume the teams are sampled from the same population? (E.g. pool size = 100, sample 4 agents each time)
+
+
+Details of implementation:
+When testing during training:
+    We set max_num_agents etc. (test-specific parameters) to be the same as training
+
+
+
+
+0213
+Implement: 
+
+Acceptance prediction:
+    add additional input of current goal and payment 
+
+0215:
+
+save prev decisions + prev offers --> form an encoder with these inputs --> fuse with state-action-mind --> feed into LSTM 
+
+0219:
+
+current implementation of prefernece & skill prediction -- use the last state
+
+update after each n episodes 
+
+TODO: 1) set args 2) optimizer: add the prediction head
